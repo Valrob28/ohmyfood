@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OhMyFood — Réservation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html">OhMyFood</a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="index.html">Accueil</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a class="btn btn-primary" href="reservation.html" aria-current="page">Réserver</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="page-header">
+        <h1>Réserver une table</h1>
+        <p>Remplissez le formulaire ci-dessous pour confirmer votre réservation.</p>
+      </header>
+
+      <form class="card form" id="reservation-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="restaurant">Restaurant</label>
+            <select id="restaurant" name="restaurant" required>
+              <option value="">Sélectionnez un restaurant…</option>
+              <option>Bistro Lumière</option>
+              <option>Trattoria Alba</option>
+              <option>Sushi Nami</option>
+            </select>
+            <p class="error" data-error-for="restaurant"></p>
+          </div>
+
+          <div class="field">
+            <label for="name">Nom complet</label>
+            <input id="name" name="name" type="text" placeholder="Ex. Marie Dupont" required>
+            <p class="error" data-error-for="name"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" placeholder="vous@exemple.com" required>
+            <p class="error" data-error-for="email"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Téléphone</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="06 12 34 56 78" required>
+            <p class="error" data-error-for="phone"></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+            <p class="error" data-error-for="date"></p>
+          </div>
+
+          <div class="field">
+            <label for="time">Heure</label>
+            <input id="time" name="time" type="time" required>
+            <p class="error" data-error-for="time"></p>
+          </div>
+
+          <div class="field">
+            <label for="guests">Nombre de couverts</label>
+            <input id="guests" name="guests" type="number" min="1" max="20" step="1" value="2" required>
+            <p class="error" data-error-for="guests"></p>
+          </div>
+
+          <div class="field field-span-2">
+            <label for="notes">Notes (optionnel)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Allergies, préférences, occasion spéciale…"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Confirmer la réservation</button>
+          <a class="btn btn-ghost" href="restaurants.html">Choisir un autre restaurant</a>
+        </div>
+
+        <div class="alert success" id="reservation-success" hidden>
+          <strong>Merci !</strong> Votre réservation a bien été enregistrée. Un email de confirmation vous a été envoyé.
+        </div>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> OhMyFood</p>
+        <nav class="footer-nav" aria-label="Navigation pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a href="reservation.html">Réserver</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+  </html>
+
+

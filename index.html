@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OhMyFood — Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html">OhMyFood</a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="index.html" aria-current="page">Accueil</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a class="btn btn-primary" href="reservation.html">Réserver</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <h1>Réservez votre table en quelques clics</h1>
+          <p>Découvrez les meilleurs restaurants près de chez vous et gagnez du temps avec une réservation instantanée.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="reservation.html">Réserver maintenant</a>
+            <a class="btn btn-ghost" href="restaurants.html">Voir les restaurants</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features container">
+        <h2>Pourquoi OhMyFood ?</h2>
+        <div class="grid-3">
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">🍽️</div>
+            <h3>Meilleures adresses</h3>
+            <p>Une sélection soignée de restaurants de qualité, pour tous les goûts.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3>Réservation rapide</h3>
+            <p>Formulaire clair, confirmation immédiate, plus d’attente au téléphone.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">💬</div>
+            <h3>Avis et infos</h3>
+            <p>Consultez les notes, les menus et les infos pratiques en un clin d’œil.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta container">
+        <div class="card cta-card">
+          <div>
+            <h2>Prêt à réserver ?</h2>
+            <p>Choisissez un restaurant et réservez votre table dès maintenant.</p>
+          </div>
+          <a class="btn btn-primary" href="reservation.html">Commencer</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> OhMyFood</p>
+        <nav class="footer-nav" aria-label="Navigation pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a href="reservation.html">Réserver</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+  </html>
+
+

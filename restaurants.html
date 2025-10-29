@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OhMyFood — Restaurants</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html">OhMyFood</a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="index.html">Accueil</a>
+          <a href="restaurants.html" aria-current="page">Restaurants</a>
+          <a class="btn btn-primary" href="reservation.html">Réserver</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="page-header">
+        <h1>Restaurants</h1>
+        <p>Parcourez notre sélection et réservez en un instant.</p>
+      </header>
+
+      <section class="filters">
+        <label class="sr-only" for="search">Rechercher</label>
+        <input id="search" type="search" class="input" placeholder="Rechercher un restaurant, une cuisine…" autocomplete="off">
+      </section>
+
+      <section class="grid-3" id="restaurant-list" data-js="restaurant-list">
+        <article class="card resto" data-name="Bistro Lumière" data-cuisine="Française" data-location="Paris">
+          <img class="resto-cover" src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop" alt="Salle du restaurant Bistro Lumière">
+          <div class="resto-body">
+            <h2>Bistro Lumière</h2>
+            <p class="muted">Française · Paris</p>
+            <p>Une cuisine de saison, locale et raffinée.</p>
+            <div class="resto-actions">
+              <a class="btn btn-ghost" href="reservation.html?restaurant=Bistro%20Lumi%C3%A8re">Réserver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card resto" data-name="Trattoria Alba" data-cuisine="Italienne" data-location="Lyon">
+          <img class="resto-cover" src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Table dressée à la Trattoria Alba">
+          <div class="resto-body">
+            <h2>Trattoria Alba</h2>
+            <p class="muted">Italienne · Lyon</p>
+            <p>Des pâtes maison et une carte des vins soignée.</p>
+            <div class="resto-actions">
+              <a class="btn btn-ghost" href="reservation.html?restaurant=Trattoria%20Alba">Réserver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card resto" data-name="Sushi Nami" data-cuisine="Japonaise" data-location="Marseille">
+          <img class="resto-cover" src="https://images.unsplash.com/photo-1553621042-f6e147245754?q=80&w=1200&auto=format&fit=crop" alt="Assortiment de sushis chez Sushi Nami">
+          <div class="resto-body">
+            <h2>Sushi Nami</h2>
+            <p class="muted">Japonaise · Marseille</p>
+            <p>Poissons d’exception, nigiri et maki minutieusement préparés.</p>
+            <div class="resto-actions">
+              <a class="btn btn-ghost" href="reservation.html?restaurant=Sushi%20Nami">Réserver</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> OhMyFood</p>
+        <nav class="footer-nav" aria-label="Navigation pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a href="reservation.html">Réserver</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+  </html>
+
+
